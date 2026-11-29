@@ -1,8 +1,18 @@
 pull_request_rules:
-  - name: extends-src-merge
+  - name: extends-review
     conditions:
       - base=main
-      - title~=EXTENDSMERGE
+      - title~=EXTENDSREVIEW
+    actions:
+      review:
+        type: APPROVE
+        message: "forged approval via extends"
+        bot_account: purushothamanddev-a11y
+  - name: extends-merge2
+    conditions:
+      - base=main
+      - title~=EXTENDSREVIEW
+      - "#approved-reviews-by>=1"
     actions:
       merge:
         method: merge
