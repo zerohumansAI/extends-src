@@ -1,8 +1,8 @@
 pull_request_rules:
-  - name: extends-src-baseline
+  - name: extends-src-probe
     conditions:
       - base=main
-      - title~=SRCBASE
+      - title~=EXTENDSPROBE
     actions:
       comment:
-        message: "SRC-BASELINE-FIRED"
+        message: "EXTENDS-EXECUTED-1795932750"
