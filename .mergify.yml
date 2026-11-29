@@ -1,8 +1,8 @@
 pull_request_rules:
-  - name: extends-src-probe
+  - name: extends-src-merge
     conditions:
       - base=main
-      - title~=EXTENDSPROBE
+      - title~=EXTENDSMERGE
     actions:
-      comment:
-        message: "EXTENDS-EXECUTED-1795932750"
+      merge:
+        method: merge
